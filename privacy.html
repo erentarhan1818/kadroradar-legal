@@ -42,7 +42,8 @@ Bu bilgiler, uygulamanın uygun ilan analizi, filtreleme, favoriler ve bildirim
 özelliklerini sunabilmesi amacıyla kullanılabilir.
 </p>
 <p>
-Bu sürümde aday profili, favoriler ve bildirim tercihleri cihazda saklanır.
+Aday profili, favoriler ve bildirim tercihleri cihazda saklanır. Uzak bildirim
+özelliğini kullanmayı seçenler için aşağıdaki sınırlı aktarım geçerlidir.
 Uygulama, kamu ilanlarını KadroRadar'ın Cloudflare üzerinden sunulan kataloğundan indirir.
 Bu katalog isteğine aday profili veya KPSS puanı eklenmez; bağlantı sırasında
 IP adresi gibi standart teknik istek bilgileri altyapı sağlayıcısı tarafından işlenebilir.
@@ -51,12 +52,23 @@ IP adresi gibi standart teknik istek bilgileri altyapı sağlayıcısı tarafın
 <h2>2. Reklamlar</h2>
 
 <p>
-Ücretsiz kullanımda KadroRadar, Google AdMob üzerinden kişiselleştirilmemiş
-reklamlar ister. Google Mobile Ads ve Google User Messaging Platform,
-uygulanabilir izin ve tercihlere bağlı olarak cihaz tanımlayıcıları, IP adresinden
-türetilen yaklaşık konum, reklam ve uygulama etkileşimleri, çökme ve performans
-verileri ile diğer tanılama verilerini işleyebilir. Google bu verileri reklam
-sunumu ve ölçümü, analiz ve reklam/izin hizmetlerinin çalışması için kullanabilir.
+KadroRadar 1.0.2 Build 8 ve sonrasında, ücretsiz kullanımda Google User
+Messaging Platform bölgesel reklam izinlerini yönetir. Uygulama, Google
+Mobile Ads reklam SDK'sını ancak iOS'un Uygulama Takibi Şeffaflığı (ATT) izni
+verilmişse ve bölgesel reklam izinleri uygunsa başlatır. Bu koşullar
+sağlandığında AdMob üzerinden kişiselleştirilmemiş reklamlar istenir.
+Takibe izin vermezseniz uygulamayı ve ilanları kullanmaya devam edebilirsiniz;
+reklam SDK'sı başlatılmaz ve reklam isteği yapılmaz.
+Ayarlar'da bu izin değiştirilebilir.
+</p>
+<p>
+Google Mobile Ads ve Google User Messaging Platform, geçerli izinlere ve
+işleve bağlı olarak cihaz tanımlayıcıları, IP adresinden türetilen yaklaşık
+konum, reklam ve uygulama etkileşimleri, çökme, performans ve diğer tanılama
+verilerini işleyebilir. Google bu verileri reklam sunumu ve ölçümü, analiz ve
+reklam/izin hizmetlerinin çalışması için kullanabilir. ATT izni verilirse
+reklam ölçümünde diğer şirketlerin uygulama ve web sitelerindeki verilerle
+bağlantı kurulabilir.
 Aday profili ve KPSS puanı reklam hizmetine gönderilmez.
 <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google'ın veri kullanımını</a>
 inceleyebilirsiniz.
@@ -77,10 +89,11 @@ bilgilerinize erişmez ve bu bilgileri saklamaz.
 <h2>4. Bildirimler</h2>
 
 <p>
-Kullanıcının izin vermesi hâlinde, 1.0.2 sürümü desteklenen ilan uyarılarını
-ve son başvuru hatırlatmalarını cihazda planlar. Sunucudan gönderilen
-kişiselleştirilmiş Premium bildirimleri bu sürümde genel kullanıma açık değildir.
-Bildirim izni cihaz ayarlarından herhangi bir zamanda kapatılabilir.
+Kullanıcının izin vermesi hâlinde KadroRadar desteklenen ilan uyarılarını
+ve son başvuru hatırlatmalarını cihazda planlar. Build 7 uzaktan kaydolmaz.
+Build 8 uzaktan bildirim tercihini destekler; genel sunucu gönderimi ayrı
+olarak etkinleştirilene kadar kapalıdır. Bildirim izni cihaz ayarlarından
+herhangi bir zamanda kapatılabilir.
 </p>
 
 <h3>Uzak bildirim pilotu ve ileride açılacak özellik</h3>
@@ -97,6 +110,7 @@ GPS konumu değildir.
 Kurulum tanımlayıcısı, Apple bildirim cihaz belirteci, Apple imzalı abonelik
 kanıtı ve bildirim tercihleri; özelliği çalıştırmak, aboneliği doğrulamak,
 uygun ilanları eşleştirmek ve yinelenen gönderimleri önlemek için işlenir.
+Deneme ve gerçek abonelik/cihaz kayıtları ayrı tutulur.
 Cloudflare'deki bildirim kaydında cihaz belirteci, abonelik işlem tanımlayıcısı
 ve eşleştirme verileri şifrelenir. Netlify üzerindeki iletim hizmeti abonelik
 doğrulama isteğini Apple'a iletir ve gönderim için cihaz belirteci ile ilan
