@@ -20,7 +20,7 @@
 <body>
 
 <h1>KadroRadar Gizlilik Politikası</h1>
-<p><strong>Son güncelleme:</strong> 20 Eylül 2026</p>
+<p><strong>Son güncelleme:</strong> 27 Kasım 2026</p>
 
 <p>
 KadroRadar, kullanıcıların kamu personel alımı ve iş ilanlarını takip etmelerine,
@@ -51,10 +51,15 @@ IP adresi gibi standart teknik istek bilgileri altyapı sağlayıcısı tarafın
 <h2>2. Reklamlar</h2>
 
 <p>
-KadroRadar'ın ücretsiz sürümünde Google AdMob gibi üçüncü taraf reklam hizmetleri
-kullanılabilir. Bu hizmetler cihaz bilgileri, reklam tanımlayıcıları ve reklam
-etkileşimleri gibi bazı teknik verileri kendi gizlilik politikaları kapsamında
-işleyebilir.
+Ücretsiz kullanımda KadroRadar, Google AdMob üzerinden kişiselleştirilmemiş
+reklamlar ister. Google Mobile Ads ve Google User Messaging Platform,
+uygulanabilir izin ve tercihlere bağlı olarak cihaz tanımlayıcıları, IP adresinden
+türetilen yaklaşık konum, reklam ve uygulama etkileşimleri, çökme ve performans
+verileri ile diğer tanılama verilerini işleyebilir. Google bu verileri reklam
+sunumu ve ölçümü, analiz ve reklam/izin hizmetlerinin çalışması için kullanabilir.
+Aday profili ve KPSS puanı reklam hizmetine gönderilmez.
+<a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google'ın veri kullanımını</a>
+inceleyebilirsiniz.
 </p>
 
 <p>
@@ -72,10 +77,39 @@ bilgilerinize erişmez ve bu bilgileri saklamaz.
 <h2>4. Bildirimler</h2>
 
 <p>
-Kullanıcının izin vermesi halinde, bu sürüm desteklenen ilan uyarılarını ve
-son başvuru hatırlatmalarını cihazda planlar. Kişiselleştirilmiş uzak bildirim
-özelliği genel kullanıma açık değildir. Bildirim izni cihaz ayarlarından
-herhangi bir zamanda kapatılabilir.
+Kullanıcının izin vermesi hâlinde, 1.0.2 sürümü desteklenen ilan uyarılarını
+ve son başvuru hatırlatmalarını cihazda planlar. Sunucudan gönderilen
+kişiselleştirilmiş Premium bildirimleri bu sürümde genel kullanıma açık değildir.
+Bildirim izni cihaz ayarlarından herhangi bir zamanda kapatılabilir.
+</p>
+
+<h3>Uzak bildirim pilotu ve ileride açılacak özellik</h3>
+<p>
+Yalnızca uzak bildirim özelliği sunulan, bildirim izni vermiş ve doğrulanmış
+Premium aboneliği olan kurulumlarda, eşleştirme için gerekli aday bilgileri
+ve bildirim tercihleri Cloudflare üzerindeki KadroRadar bildirim hizmetine
+gönderilir. Bunlar eğitim düzeyi, bölüm, KPSS türü ve puanı, nitelik kodları,
+ilan tercihleri, şehir/ilçe tercihi ve girilmişse yaş ve belge türü bilgisini
+içerebilir. Kimlik belgesi veya sertifika dosyası istenmez; şehir tercihi
+GPS konumu değildir.
+</p>
+<p>
+Kurulum tanımlayıcısı, Apple bildirim cihaz belirteci, Apple imzalı abonelik
+kanıtı ve bildirim tercihleri; özelliği çalıştırmak, aboneliği doğrulamak,
+uygun ilanları eşleştirmek ve yinelenen gönderimleri önlemek için işlenir.
+Cloudflare'deki bildirim kaydında cihaz belirteci, abonelik işlem tanımlayıcısı
+ve eşleştirme verileri şifrelenir. Netlify üzerindeki iletim hizmeti abonelik
+doğrulama isteğini Apple'a iletir ve gönderim için cihaz belirteci ile ilan
+bildirimini Apple Push Notification service'e (APNs) gönderir. Aday profili
+reklam veya izleme amacıyla bu bildirim hizmetinden paylaşılmaz.
+</p>
+<p>
+Uzak bildirim erişimi olan kullanıcı bildirimleri uygulamadan kapattığında ve
+kapatma isteği sunucuya ulaştığında, eşleştirme verileri ile gönderim belirteci
+aktif kayıttan kaldırılır; bekleyen gönderimler durdurulur. Temizlik görevi
+45 günden uzun süredir güncellenmemiş kurulumları ve sonlanmış gönderim
+kayıtlarını temizleyecek şekilde yapılandırılmıştır. Daha önce silme veya
+gizlilik talebi için aşağıdaki destek adresine yazabilirsiniz.
 </p>
 
 <h2>5. Resmi Kaynaklar ve Harici Bağlantılar</h2>
@@ -94,8 +128,10 @@ sitesinden doğrulaması önerilir.
 <h2>6. Üçüncü Taraf Hizmetleri</h2>
 
 <p>
-Uygulamada Apple App Store, StoreKit, Google AdMob ve işletim sistemi tarafından
-sunulan bildirim hizmetleri gibi üçüncü taraf servisler kullanılabilir.
+Uygulamada Apple App Store, StoreKit, Google AdMob ve Google User Messaging
+Platform kullanılır. Cloudflare kamu ilanı kataloğunu ve izinli uzak bildirim
+pilotunun kayıtlarını barındırır. Netlify ve Apple APNs yalnızca uzak bildirim
+pilotunda veya özellik etkin olduğunda iletimde kullanılır.
 Bu servislerin veri işleme faaliyetleri kendi gizlilik politikalarına tabidir.
 </p>
 
